@@ -26,16 +26,17 @@ Once the resistors have been soldered, the bottom of your board should look like
 Go ahead and trim the leftover lead (little bits of metal) and put them aside. You will need these bits later on!
 ![](https://i.imgur.com/U1FIXUl.jpg)
 
-#Step 3: Install 3K and 100K/300K Resistors (R1, R3)
+# Step 3: Install 3K and 100K/300K Resistors (R1, R3)
 
 Now that you are a master at soldering resistors, go ahead and install a 3K resistor in R1 and a 100K/300K resistor in R3.
 ![](https://i.imgur.com/dolkZzk.jpg)
 ![](https://i.imgur.com/VhQg772.jpg)
 
 And solder them in place! Be sure to flip the board over and trim the resistors.
+Your board should now look like this.
 ![](https://i.imgur.com/68PJpIz.jpg)
 
-Your board should now look like this.
+
 ![](https://i.imgur.com/HfKezEe.jpg)
 
 #Step 4: Install Diode (D2) 
@@ -44,33 +45,36 @@ Your board should now look like this.
 
 Now install the diode. If you look close, you can see that the part has a black band. And if you look at the board, you can see the little white band. The black band needs to go on top of the white band!
 
-![](https://i.imgur.com/rl99AGk.jpg)
+![](https://i.imgur.com/HfKezEe.jpg)
 
 And solder it in place! Be sure to trim the leads on the bottom.
-![](https://i.imgur.com/GhjoRxu.jpg)
+![](https://i.imgur.com/rl99AGk.jpg)
 
 #Step 5: Install 10uF Capacitor (C1)
 
 Now install the 10uF capacitor (C1) on the board. 
-![](https://i.imgur.com/SE17iZK.jpg)
+
+![](https://i.imgur.com/GhjoRxu.jpg)
+
 
 You may bend the legs out so it fits well. Then flip the board over and solder it!
-![](https://i.imgur.com/yLMswjv.jpg)
+![](https://i.imgur.com/SE17iZK.jpg)
 
 And your board should look like this.
-![](https://i.imgur.com/NYA3xAe.jpg)
+![](https://i.imgur.com/yLMswjv.jpg)
 
 #Step 6: Build Accelerometer 
 
 Go ahead and pull out the accelerometer out, it is in a baggie like this.
+![](https://i.imgur.com/NYA3xAe.jpg)
 ![](https://i.imgur.com/eM6tNaH.jpg)
-![](https://i.imgur.com/8WwEZIn.jpg)
+
 
 So go ahead and install the long straight pin like this
-
-![](https://i.imgur.com/5DdswyR.jpg)
+![](https://i.imgur.com/8WwEZIn.jpg)
 
 And solder it!
+![](https://i.imgur.com/5DdswyR.jpg)
 ![](https://i.imgur.com/dCyqg7s.jpg)
 
 #Step 7: Install Accelerometer on rover
