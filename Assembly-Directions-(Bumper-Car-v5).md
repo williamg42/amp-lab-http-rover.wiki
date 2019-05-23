@@ -63,7 +63,7 @@ You may bend the legs out so it fits well. Then flip the board over and solder i
 And your board should look like this.
 ![](https://i.imgur.com/yLMswjv.jpg)
 
-#Step 6: Build Accelerometer 
+# Step 6: Build Accelerometer 
 
 Go ahead and pull out the accelerometer out, it is in a baggie like this.
 ![](https://i.imgur.com/NYA3xAe.jpg)
@@ -75,27 +75,28 @@ So go ahead and install the long straight pin like this
 
 And solder it!
 ![](https://i.imgur.com/5DdswyR.jpg)
+
+# Step 7: Install Accelerometer on rover
+Now install the accelerometer you just built on the rover!
 ![](https://i.imgur.com/dCyqg7s.jpg)
 
-#Step 7: Install Accelerometer on rover
-
-Now install the accelerometer you just built on the rover!
+Flip the board
 
 ![](https://i.imgur.com/f6hVg2a.jpg)
 
-And flip the board over and solder it.
+And solder it.
 
 ![](https://i.imgur.com/6Pzb8kn.jpg)
-![](https://i.imgur.com/Q7JJmvi.jpg)
 
 It should look like this on top now!
 
-![](https://i.imgur.com/bWG6J1u.jpg)
+![](https://i.imgur.com/Q7JJmvi.jpg)
 
-#Step 8: Install Motor Controllers (U1, U4)
+# Step 8: Install Motor Controllers (U1, U4)
 
 Now it is time to install the motor controllers! If you look at the chip and the board, you can see there is a notch on the chip and a dip in the white box.
 
+![](https://i.imgur.com/bWG6J1u.jpg)
 ![](https://i.imgur.com/7EXPgYX.jpg)
 
 Make sure they line up!
@@ -103,9 +104,10 @@ Make sure they line up!
 ![](https://i.imgur.com/7EXPgYX.jpg)
 
 The go ahead and flip the board over and solder it. 
-![](https://i.imgur.com/OUr6F5B.jpg)
 
 Now do the same thing to the other side.
+![](https://i.imgur.com/OUr6F5B.jpg)
+
 ![](https://i.imgur.com/5qwEHzM.jpg)
 ![](https://i.imgur.com/6UPyxQg.jpg)
 ![](https://i.imgur.com/gsKc5R9.jpg)
