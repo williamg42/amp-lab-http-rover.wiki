@@ -36,10 +36,7 @@ And solder them in place! Be sure to flip the board over and trim the resistors.
 Your board should now look like this.
 ![](https://i.imgur.com/68PJpIz.jpg)
 
-
-![](https://i.imgur.com/HfKezEe.jpg)
-
-#Step 4: Install Diode (D2) 
+# Step 4: Install Diode (D2) 
 
 # DO NOT INSTALL BACKWARDS
 
@@ -50,7 +47,7 @@ Now install the diode. If you look close, you can see that the part has a black 
 And solder it in place! Be sure to trim the leads on the bottom.
 ![](https://i.imgur.com/rl99AGk.jpg)
 
-#Step 5: Install 10uF Capacitor (C1)
+# Step 5: Install 10uF Capacitor (C1)
 
 Now install the 10uF capacitor (C1) on the board. 
 
@@ -110,7 +107,11 @@ Now do the same thing to the other side.
 
 ![](https://i.imgur.com/5qwEHzM.jpg)
 ![](https://i.imgur.com/6UPyxQg.jpg)
-![](https://i.imgur.com/gsKc5R9.jpg)
+
+Your board should look like this!
+
+
+
 ![](https://i.imgur.com/toH6BwE.jpg)
 ![](https://i.imgur.com/YE70IIF.jpg)
 ![](https://i.imgur.com/dUVWTZT.jpg)
