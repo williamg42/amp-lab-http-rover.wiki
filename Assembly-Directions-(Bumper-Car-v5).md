@@ -292,5 +292,9 @@ Next, slide it into the battery holder so that the positive faces inwards (with 
 
 ![](https://i.imgur.com/WV1rKY3.png)
 
+# Step 23: Speed your rover up!
+
+Rotate the small brass screw on the blue power supply counter clockwise until the 6V LED turns on! This screw changes the voltage going to the motor, allowing your robot to have a higher or lower top speed!
+
 With that, you have completed the assembly of your low-cost rover! Head over to the YouTube video https://tinyurl.com/amplab-rover-video to see how to configure the Onion Omega and get the WiFi working on the rover.
 Congratulations!
