@@ -272,10 +272,7 @@ After that, go ahead and install the two wheels by pushing them into the motors.
 
 In your kit, there are two screws, nuts, and standoffs as well as a metal wheel:
 
-![](https://i.imgur.com/soKsep0.png)
-![](https://i.imgur.com/xLxnkS4.png)
-![](https://i.imgur.com/u5jhwoJ.png)
-![](https://i.imgur.com/1OWyxwC.png)
+![](https://i.imgur.com/soKsep0.png)![](https://i.imgur.com/xLxnkS4.png)![](https://i.imgur.com/u5jhwoJ.png)![](https://i.imgur.com/1OWyxwC.png)
 
 Take the two screws and screw them into these two holes:
 
