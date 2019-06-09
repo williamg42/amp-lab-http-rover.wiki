@@ -2,4 +2,4 @@ Welcome to the amp-lab-http-rover wiki!
 
 ![Low Cost Rover](https://29796c4d-a-d8d7ceb9-s-sites.googlegroups.com/a/vt.edu/amp_lab/projects/low-cost-rover-workshop/DSC_2572.JPG?attachauth=ANoY7coJDAR4WfiSITBPYWkV8BQA3FSMjNWxsSSugAECLWpBi_YBoB3M1AULs4-KCGyxFzXB6UMBrJqr2_fFUFXU9kTK0KEtE_KUM2ecVye-GCIEHx_e31Br6UfJLNampeRmZNpd1i-5kQtZFiP57H5Mc8_RMkV_UMsou0P2QLhVU1RZQvcz689E3e9QX_w-6txjPYvUEl7-PVLrpgxchIJ_ye01pBPAUHtZq-wIDQ5riTgqszYAFvaxDGPheHEu8uvG8TbHup32&attredirects=0)
 
-The wiki will be broken down into assembly directions for the most recent low cost rover (and eventually I will be uploading the final BOM and hardware files) and notes about the various branches. Please note the majority of the branches are me playing with various features and other add-ons to the default low cost rover. The average user will probably only want to use the master branch (button interface, less speed control but minimal overhead) or the Joystick branch (uses a virtual or real gamepad/joystick to control the rover.)
+The wiki contains the most up to date build instructions for the low cost rovers and well as the most recent BOM. 
