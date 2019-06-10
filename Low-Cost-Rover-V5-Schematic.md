@@ -1,3 +1,3 @@
 # Schematic of the newest Low-Cost Rover. Includes explanation of component sections.
 
-![](https://imgur.com/VS8TFsq)
+![](https://i.imgur.com/P5iI6gU.png)
